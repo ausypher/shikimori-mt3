@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## [0.6.2]
+
+### Improved
+- Added top spacing before the first forum comment so the content no longer sits directly against the divider.
+
+
 ## [0.6.1]
 
 ### Fixed
