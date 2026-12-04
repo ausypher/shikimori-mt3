@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.4]
+
+### Improved
+- Styled the “Hide” and “Expand” comments controls consistently with the “Load more” comments button.
+
+## [0.6.3]
+
+### Improved
+- Made the “Load N more comments” button more compact, closer to the original control size.
+
+
 All notable changes to this project are documented here.
 
 ## [0.6.2]
