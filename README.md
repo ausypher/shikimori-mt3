@@ -4,7 +4,7 @@
 
 ## Темы
 
-- **Светлая — v0.6.5 (актуальная)** — [Открыть CSS-файл](light/shikimori-m3-expressive_v0.6.5.css) · [Скачать CSS](https://raw.githubusercontent.com/ausypher/shikimori-mt3/main/light/shikimori-m3-expressive_v0.6.5.css)
+- **Светлая — v0.6.5 (актуальная)** — [Открыть CSS-файл](light/shikimori-m3-expressive_v0.6.5.css) · [Скачать CSS](https://cdn.jsdelivr.net/gh/ausypher/shikimori-mt3@main/light/shikimori-m3-expressive_v0.6.5.css)
 - **Тёмная** — пока не выпущена.
 
 Для новых установок используйте актуальную светлую версию **v0.6.5**.
@@ -18,7 +18,7 @@
 3. Добавьте в поле следующую строку:
 
 ```css
-@import url("https://raw.githubusercontent.com/ausypher/shikimori-mt3/main/light/shikimori-m3-expressive_v0.6.5.css");
+@import url("https://cdn.jsdelivr.net/gh/ausypher/shikimori-mt3@main/light/shikimori-m3-expressive_v0.6.5.css");
 ```
 
 4. Сохраните настройки и обновите страницу Shikimori.
